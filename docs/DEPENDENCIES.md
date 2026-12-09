@@ -69,7 +69,7 @@ Python ≥3.12 and Node.js ≥22 are required by the project; CI selects Python 
 - **Fonts:** the browser can request Source Sans 3 and Libre Caslon Display from Google Fonts. Both are [SIL OFL-1.1](https://openfontlicense.org/); the upstream notices are [Source Sans 3](https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/OFL.txt) and [Libre Caslon Display](https://raw.githubusercontent.com/google/fonts/main/ofl/librecaslondisplay/OFL.txt). These are font assets, not Apache-licensed project code. The CSS request is not version locked; local system fallbacks work without it.
 - **Data:** Census, HUD, BTS and state projection data keep their agency/source terms. See [DATA.md](DATA.md) and the [source catalog](../config/sources.json). The code license does not relicense the inputs.
 - **Hosting/development services:** GitHub provides source hosting, Actions, Pages, CodeQL, Dependabot, the dependency graph and SBOM export. Workflow actions are pinned in `.github/workflows/`; actual remote outcomes are checked separately. Registry services supply npm/PyPI packages during installation.
-- **AI assistance:** OpenAI Codex assisted research, programming, documentation and tests. No runtime AI API, AI SDK, pretrained model or model weights are included. See [DISCLOSURES.md](DISCLOSURES.md).
+- [Development disclosures](DISCLOSURES.md) describe the tools used to prepare this project.
 
 ## Machine-readable record
 
