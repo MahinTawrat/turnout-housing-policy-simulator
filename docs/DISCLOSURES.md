@@ -1,11 +1,21 @@
-# Components and disclosures
+# Disclosures
 
-First-party Python/JavaScript uses Apache-2.0. Core rebuilding uses Python's standard library; interaction tests use Node built-ins. D3 7.9.0 is vendored, declared in package.json/pnpm-lock.yaml and ISC licensed. Its notice is retained. Optional spatial packages are pinned in requirements-spatial.txt and inventoried separately.
+## AI-assisted code generation
 
-The interface optionally requests Source Sans 3 and Libre Caslon Display from Google Fonts. These font families use the SIL Open Font License. System fallbacks work offline; typography requests may reach Google. Fonts do not enter analytical equations.
+The team used OpenAI Codex for research, implementation, documentation, review, and test development. The team is responsible for the model assumptions, code, interpretation, and verification of the results.
 
-Codex assisted research, programming, reviews, explanations and tests. There is no runtime AI service, pretrained model, embedding, paid data service, secret API, database or account system. The team remains responsible for understanding and explaining all code and assumptions.
+## Pretrained models, weights, and embeddings
 
-GitHub Actions, CodeQL, Dependabot, the dependency graph and GitHub Pages provide hosted verification and deployment. The [dependency review](DEPENDENCIES.md) reconciles the GitHub SPDX export with the pinned packages and workflow actions. It also records the CodeQL service terms and the Unlicense terms of the transitive D3 package `robust-predicates`. GitHub Security records the current alert status.
+The simulator calculates results from the published equations and data. It uses no pretrained models, weights, embeddings, or runtime AI service.
 
-Census, HUD, BTS and official state projections provide public aggregated inputs. The [data documentation](DATA.md) and [source configuration](../config/sources.json) identify their terms and transformation steps. The code license applies to first-party software. The raw source cache is excluded from distribution.
+## External APIs and hosted services
+
+GitHub hosts the source, website, workflows, code scanning, dependency alerts, and dependency graph. The optional Google Fonts requests use Source Sans 3 and Libre Caslon Display under the SIL Open Font License. Browsers use system fonts offline. Source refreshes retrieve public data from Census, HUD, BTS, and state agencies. The core build runs from the pinned inputs without an account, API key, paid service, or database. [Data sources and terms](DATA_PROVENANCE.md)
+
+## Dependency licenses
+
+The core rebuild uses Python's standard library. Browser interaction tests use Node built-ins. D3 7.9.0 uses the ISC license. The optional spatial rebuild uses pinned versions of PyShp, GeographicLib, and PyClipper. The dependency review includes the Unlicense terms for the transitive D3 component `robust-predicates`, the bundled Clipper license, font terms, and the terms for the hosted CodeQL tooling. [Dependency review](DEPENDENCIES.md) · [GitHub SPDX inventory](github-sbom.spdx.json)
+
+## Generated or copied code
+
+First-party Python and JavaScript use Apache-2.0. The repository includes a vendored copy of D3 and retains its upstream notice. Third-party components and data retain their own terms. [Project notices](../NOTICE) · [D3 notice](../src/web/licenses/D3_LICENSE.txt)

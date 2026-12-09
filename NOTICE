@@ -6,4 +6,4 @@ D3 7.9.0 is ISC licensed. Its notice is retained in
 src/web/licenses/D3_LICENSE.txt and in the bundled library.
 
 Data terms are separate from the code license; see config/sources.json and
-docs/DATA.md. Codex assisted research, programming, documentation and tests.
+docs/DATA.md. Development disclosures are recorded in docs/DISCLOSURES.md.

@@ -1,6 +1,7 @@
 {
   "schema_version": "turnout.components.v1",
   "document_type": "supplementary_component_inventory",
+  "development_disclosures": "docs/DISCLOSURES.md",
   "not_a_github_sbom": true,
   "reviewed_utc_date": "2026-11-18",
   "project": {
@@ -675,13 +676,6 @@
         "docs/SECURITY.md"
       ],
       "execution_status": "Configured; actual remote checks/deployment are verified separately."
-    },
-    {
-      "name": "OpenAI Codex",
-      "purpose": "Development assistance for research, code, documentation and tests",
-      "runtime_use": false,
-      "license_scope": "Development service terms; no AI SDK, pretrained model or model weights are shipped",
-      "evidence": "docs/DISCLOSURES.md"
     },
     {
       "name": "npm registry and PyPI",
