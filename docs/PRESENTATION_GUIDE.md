@@ -1,9 +1,11 @@
 # Presentation Guide
 
-## Slide deck
+[Slide deck (PDF, 29 slides)](SLIDE_DECK.pdf) · [Policy scenario comparison (PDF, 4 pages)](POLICY_SCENARIO_COMPARISON.pdf)
 
-Export the team's final slides as a PDF of up to 30 slides. Introduce the decision Minnesota policymakers face, explain the 104,735-unit permit baseline, and show the five reforms ranked by their Default results. Show how one assumption changes the ranking and name the local evidence that would help a policymaker decide. Use figures from the same release throughout. [Minnesota comparison](POLICY_SCENARIO_COMPARISON.md)
+## Reproduce the Minnesota comparison on slide 14
 
-## Demo video
+1. [Open Minnesota in the simulator](https://mahintawrat.github.io/turnout-housing-policy-simulator/#s=MN). Keep the 2025 permitting pace of 20,947 units per year. Over 2026-2030, this gives a baseline of 104,735 units.
+2. Open **Impact Comparison**. Under Default assumptions, ADUs add an estimated 16,803 homes and missing middle housing adds 8,398. Compare each reform separately with the baseline because the same properties could qualify for multiple reforms.
+3. Switch to Low assumptions. Development fee reductions move ahead of missing middle housing. In **How It Works**, check the share of detached homes assumed to redevelop and the number of additional homes per redevelopment.
 
-Record the running simulator for up to five minutes. Select Minnesota, open the ADU scenario, and show the change from 5,037 modeled additions under Low participation to 16,803 under Default. Open **How It Works** to show how participation enters the calculation. End with one local question, such as how many owners could finance a unit. Host the recording at a link that plays without an account. [Official presentation guide](https://github.com/theturnout/housing-challenge-starter-template/blob/main/docs/PRESENTATION_GUIDE.md)
+The [Model & Assumptions Overview](MODEL_AND_ASSUMPTIONS.md) explains each calculation. The demo video is available to judges through the Demo Video field in Hack HQ.

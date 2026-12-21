@@ -48,7 +48,7 @@ Detached-home counts approximate the pool of possible properties. They do not id
 
 ## Sensitivity notes
 
-Holding Minnesota's permit baseline at **104,735**, changing five-year ADU participation from **0.3%** to **1%** to **2.5%** changes modeled additions from **5,037** to **16,803** to **42,007**. County rounding explains small differences from multiplying the statewide stock directly. With the Low assumptions, fee reduction moves ahead of missing middle. Under Default assumptions, missing middle ranks second. These cases show how assumptions affect the ranking. They carry no assigned probabilities. [Minnesota comparison](POLICY_SCENARIO_COMPARISON.md)
+Holding Minnesota's permit baseline at **104,735**, changing five-year ADU participation from **0.3%** to **1%** to **2.5%** changes modeled additions from **5,037** to **16,803** to **42,007**. County rounding explains small differences from multiplying the statewide stock directly. With the Low assumptions, fee reduction moves ahead of missing middle. Under Default assumptions, missing middle ranks second. These cases show how assumptions affect the ranking. They carry no assigned probabilities. [Minnesota comparison (PDF)](POLICY_SCENARIO_COMPARISON.pdf)
 
 ## Intended users and appropriate use cases
 

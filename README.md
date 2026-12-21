@@ -2,11 +2,13 @@
 
 Minnesota authorized 20,947 privately owned housing units in 2025. If that pace continued, Minnesota would authorize 104,735 units over five years. How much additional housing might a change in state policy allow? The simulator asks that question for all 50 states and the District of Columbia, with county detail for 3,144 counties and county equivalents.
 
-[Open the interactive tool](https://mahintawrat.github.io/turnout-housing-policy-simulator/) · [Model & Assumptions Overview](docs/MODEL_AND_ASSUMPTIONS.md) · [Policy Scenario Comparison](docs/POLICY_SCENARIO_COMPARISON.md)
+[Open the simulator in Minnesota](https://mahintawrat.github.io/turnout-housing-policy-simulator/#s=MN) · [Model & Assumptions Overview](docs/MODEL_AND_ASSUMPTIONS.md) · [Policy Scenario Comparison (PDF)](docs/POLICY_SCENARIO_COMPARISON.pdf) · [Slide Deck (PDF)](docs/SLIDE_DECK.pdf)
 
 ## What this tool does
 
 Choose the United States, a state, or a county. Compare a 2026–2030 current-rules permit baseline with five separate reforms covering accessory dwelling units (ADUs), missing middle housing, transit-oriented density, parking minimum reductions, and development fee reductions. Switch between Low, Default, and High response assumptions to see which conclusions depend on the inputs.
+
+The 2025 Census Building Permits Survey sets the five-year baseline. The ADU and missing middle scenarios use a separate count of existing detached homes from the American Community Survey to estimate how many properties could add housing.
 
 **Results** shows the selected scenario. **How It Works** traces its calculation. **Impact Comparison** compares the reforms. **Data & Sources** provides the evidence and downloads. The Minnesota comparison ranks possible additions under each policy. Actual construction, rents, and affordability depend on local conditions. Several reforms can affect the same project, so each should be compared separately with the baseline.
 
@@ -36,10 +38,11 @@ The default build uses the pinned official-source reconstruction. To download th
 | Document | What to look for |
 | --- | --- |
 | [Model & Assumptions Overview](docs/MODEL_AND_ASSUMPTIONS.md) | Baseline, data preparation, policy equations, sensitivity, and limits. |
-| [Policy Scenario Comparison](docs/POLICY_SCENARIO_COMPARISON.md) | Minnesota's five reforms ranked under common assumptions. |
+| [Policy Scenario Comparison](docs/POLICY_SCENARIO_COMPARISON.pdf) | Four-page brief on the five Minnesota reforms, the assumptions that matter most, and the limits of the estimates. |
+| [Slide Deck](docs/SLIDE_DECK.pdf) | 29 slides. Slide 14 compares all five reforms under Low, Default, and High assumptions. |
 | [Data Provenance](docs/DATA_PROVENANCE.md) | Dataset versions, terms, cleaning decisions, and coverage. |
 | [Disclosures](docs/DISCLOSURES.md) | Development tools, hosted services, third-party components, and data terms. |
-| [Presentation Guide](docs/PRESENTATION_GUIDE.md) | Slide and video requirements and a reproducible Minnesota demonstration. |
+| [Presentation Guide](docs/PRESENTATION_GUIDE.md) | How to reproduce the Minnesota results on slide 14. |
 | [Submission Checklist](SUBMISSION_CHECKLIST.md) | Materials and checks for the version entered in Hack HQ. |
 
 ## License

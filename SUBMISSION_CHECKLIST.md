@@ -1,6 +1,6 @@
 # Submission Checklist
 
-Use this list for the exact commit entered in Hack HQ. The team leader submits the entry after confirming the outstanding materials and checks.
+The team leader submits one entry in Hack HQ. Use the same commit for the source code, the documents below, and the slide deck link.
 
 ## Eligibility checks
 
@@ -16,9 +16,9 @@ Use this list for the exact commit entered in Hack HQ. The team leader submits t
 | --- | --- |
 | Working simulator and public source | [Live tool](https://mahintawrat.github.io/turnout-housing-policy-simulator/) and this repository. |
 | Model & Assumptions Overview | [Open overview](docs/MODEL_AND_ASSUMPTIONS.md). Maximum 25 single-spaced pages. |
-| Policy Scenario Comparison | [Open comparison](docs/POLICY_SCENARIO_COMPARISON.md). Maximum 4 single-spaced pages. If the team adopts a later brief, update this link and the README before recording the final commit SHA. |
-| Slide deck | Add the team's final PDF, maximum 30 slides, and enter its viewing URL in Hack HQ. |
-| Demo video | Enter the final recording URL in Hack HQ. Verify that the video plays without an account and runs no longer than five minutes. |
+| Policy Scenario Comparison | [Open the four-page Minnesota brief](docs/POLICY_SCENARIO_COMPARISON.pdf). Judges can also find it through the README. |
+| Slide deck | [Open the 29-slide PDF](docs/SLIDE_DECK.pdf). Enter the link to this file at the submitted commit in Hack HQ. |
+| Demo video | Enter the unlisted YouTube link in the Demo Video field. Check that it plays without signing in and runs no longer than five minutes. |
 | Supporting records | [Data provenance](docs/DATA_PROVENANCE.md), [disclosures](docs/DISCLOSURES.md), and [software bill of materials](docs/github-sbom.spdx.json). |
 
 ## Final entry
