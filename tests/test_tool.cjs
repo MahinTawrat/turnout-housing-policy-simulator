@@ -145,6 +145,17 @@ try{
  for(const [key,expected] of [['Home','result'],['ArrowLeft','data'],['ArrowRight','result'],['End','data']]){tabs.find(t=>t.dataset.tab===ui.selectedTab()).dispatch('keydown',{key});assert.strictEqual(ui.selectedTab(),expected);assert.strictEqual(document.activeElement.dataset.tab,expected);report.tabKeys++;}
  for(const tab of tabs){tab.click();for(const pane of panes)assert.strictEqual(pane.attrs.tabindex,pane.dataset.pane===tab.dataset.tab?'0':'-1','Active content can receive keyboard focus for scrolling');}
  for(const target of ['calculation','methodology']){const action=node('button',{'data-open-view':target});document.dispatchEvent({type:'click',target:action});assert.strictEqual(ui.selectedTab(),'calculation','Results action and legacy method links open How It Works');assert.strictEqual(document.activeElement.dataset.tab,'calculation','Results action places keyboard focus on the active tab');}
+ // Only the survey margin gets smaller type. Preserve zero and unavailable values.
+ for(const [renter,renterMOE,expected] of [
+  [2822203,22020.459509,'2,822,203<span class="pv-moe"> ± 22,020</span>'],
+  [64,0,'64<span class="pv-moe"> ± 0</span>'],
+  [64,null,'64'],[null,53,'Not available']
+ ]){
+  const c={policy:'missing_middle',record:{evidence:{crowding:{renter,renterMOE}}}};
+  const result=w.TurnoutOptionA.render(c);
+  assert(result.includes('<strong>'+expected+'</strong><div><b>Crowded renter households</b>'),'Crowding estimate and inline survey margin');
+  assert.strictEqual(result.includes('class="pv-moe"'),renter!==null&&renterMOE!==null);
+ }
  const cassAnswers={adu:[46,56,460],missing_middle:[23,33,230],fee:[2,12,20],tod:[0,10,0],parking:[1,11,10]};
  for(const [policy,[extra,total,increase]] of Object.entries(cassAnswers)){
   ui.set('IL','17017',policy,'default');const m=ui.metric(),html=ui.finalCalculationHtml(),rows=w.TurnoutHowItWorks.contextRows(ui.explanationContext());
@@ -154,7 +165,13 @@ try{
   assert(rows.find(r=>r.id==='rent-burden').value==='28.6%','Observed renter-burden denominator');
   assert(rows.find(r=>r.id==='household-outlook').value==='133–208 fewer households','Separate demographic outlook');
   if(policy==='adu')assert(rows.find(r=>r.id==='small-households').value==='60.7%');
-  if(policy==='missing_middle'){assert(rows.find(r=>r.id==='small-buildings').value==='202');assert(rows.find(r=>r.id==='large-renter-households').value==='643');assert(rows.find(r=>r.id==='crowded-renters').value==='64 ± 53','Survey margin remains visible');assert(/22.77/.test(html));}
+  if(policy==='missing_middle'){
+   assert(rows.find(r=>r.id==='small-buildings').value==='202');
+   assert(rows.find(r=>r.id==='large-renter-households').value==='643');
+   assert(rows.find(r=>r.id==='crowded-renters').value==='64 ± 53','Survey margin remains visible');
+   assert(html.includes('64<span class="pv-moe"> ± 53</span>'),'How It Works preserves the same inline margin');
+   assert(/22.77/.test(html));
+  }
   if(policy==='tod'){assert(rows.find(r=>r.id==='large-buildings').value==='293');assert(/measured exposure of zero/i.test(html));assert(/B25024/.test(html)&&/including water/.test(html),'Actual mapped source and geographic method');}
   if(policy==='fee')assert(/142.86%/.test(html)&&/1.5 → <strong>\+2/.test(html),'Fee cap and ties-to-even example');
   if(policy==='parking')assert(/68.57%/.test(html)&&/0.75 → <strong>\+1/.test(html),'Parking saving, cap and rounding example');

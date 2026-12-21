@@ -27,7 +27,7 @@
     fee:{title:'Development Fee Reduction',summary:'Reduces major fees paid during housing development, including planning, building, environmental review and impact fees. The standardized challenge example cuts fees by half.',reason:'Lower fees could reduce upfront development costs and potentially make additional housing projects financially feasible.',housing:'Several housing types, where fees materially affect project economics.',check:'Actual local fees, complete project budgets, construction feasibility and funding for roads, water and sewer infrastructure.',caution:'The $50,000 starting fee and the selected saving are challenge assumptions, not observed local charges. Lower fees do not automatically mean affordable rents.'}
   };
   const row=(value,title,note,status='Census survey estimate')=>({value,title,note,status});
-  const fact=item=>'<div class="pv-local-fact"><strong>'+esc(item.value)+'</strong><div><b>'+esc(item.title)+'</b><small>'+esc(item.note)+'</small><em>'+esc(item.status)+'</em></div></div>';
+  const fact=item=>'<div class="pv-local-fact"><strong>'+esc(item.value).replace(/ ± [\d,]+$/, '<span class="pv-moe">$&</span>')+'</strong><div><b>'+esc(item.title)+'</b><small>'+esc(item.note)+'</small><em>'+esc(item.status)+'</em></div></div>';
   const step=(number,title)=>'<div class="pv-stephead"><span class="dc-step-number" aria-hidden="true">'+number+'</span><h4>'+esc(title)+'</h4></div>';
   function householdOutlook(c){
     const changes=c.record?.demand?.hhChange||{};

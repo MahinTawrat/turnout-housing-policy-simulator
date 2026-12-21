@@ -74,7 +74,7 @@
   }
   function factTable(rows,caption){
     return '<div class="hiw-table-wrap pv-table-scroll"><table class="pv-data-table"><caption>'+escape(caption)+'</caption><thead><tr><th scope="col">Value</th><th scope="col">Source and calculation</th><th scope="col">What it means</th></tr></thead><tbody>'+rows.map(item=>
-      '<tr data-hiw-fact="'+escape(item.id)+'"><th scope="row"><span class="hiw-value">'+escape(item.value)+'</span><span class="hiw-label">'+escape(item.label)+'</span><small class="hiw-classification">'+escape(item.classification)+'</small></th><td data-label="Source and calculation"><b>'+escape(item.source)+'</b><p>'+escape(item.derivation)+'</p></td><td data-label="What it means">'+escape(item.meaning)+'</td></tr>').join('')+'</tbody></table></div>';
+      '<tr data-hiw-fact="'+escape(item.id)+'"><th scope="row"><span class="hiw-value">'+escape(item.value).replace(/ ± [\d,]+$/, '<span class="pv-moe">$&</span>')+'</span><span class="hiw-label">'+escape(item.label)+'</span><small class="hiw-classification">'+escape(item.classification)+'</small></th><td data-label="Source and calculation"><b>'+escape(item.source)+'</b><p>'+escape(item.derivation)+'</p></td><td data-label="What it means">'+escape(item.meaning)+'</td></tr>').join('')+'</tbody></table></div>';
   }
   function policyDescription(c){
     return {

@@ -47,6 +47,7 @@ body.decision-card .pv-results p,body.decision-card .pv-how p{margin:0;line-heig
 .pv-local-fact{display:flex;align-items:start;gap:6px;min-width:0;padding:5px 1px;border-bottom:1px solid #eadecf}
 .pv-context-grid .pv-local-fact:nth-last-child(-n+2){border-bottom:0}
 .pv-local-fact strong{color:#704b40;font:22px/1 var(--serif);white-space:nowrap;flex:none}
+.pv-moe{font-size:max(60%,10px);white-space:nowrap}
 .pv-local-fact>div{min-width:0}
 .pv-local-fact b{font-size:10.6px;display:block;line-height:1.13;color:#513c35}
 .pv-local-fact small{font-size:9.6px;line-height:1.16;color:#756358;display:block;margin-top:2px}
@@ -310,12 +311,14 @@ body.decision-card .tv-compact .pv-bottom-note{font-size:10.2px;padding-top:4px;
  body.decision-card #resultPane{overflow:auto!important}
  body.decision-card .pv-results.tv-compact{display:flex;flex-direction:column;gap:12px}
  body.decision-card .pv-results.tv-compact .pv-context-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ body.decision-card .pv-results.tv-compact .pv-context-grid:has(.pv-moe){grid-template-columns:repeat(2,minmax(min-content,1fr))}
 }
 /* Missing-middle has five evidence items; keep them in one row to preserve
    reading size without doubling the height of the context section. */
 @media(min-width:1180px){
  body.decision-card .tv-compact .pv-context-grid:has(> .pv-local-fact:nth-child(5)){
-   grid-template-columns:repeat(5,minmax(0,1fr));gap:0 8px;
+   /* Only borrow space from other columns if a single-line value needs it. */
+   grid-template-columns:repeat(5,minmax(min-content,1fr));gap:0 8px;
  }
  body.decision-card .tv-compact .pv-context-grid:has(> .pv-local-fact:nth-child(5)) .pv-local-fact{border-bottom:0}
  body.decision-card .tv-compact .pv-context-grid:has(> .pv-local-fact:nth-child(5)) .pv-local-fact strong{font-size:18px}
